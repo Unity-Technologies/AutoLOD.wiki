@@ -7,7 +7,7 @@
 ## Settings / Preferences
 These preferences are located under `Edit->Preferences...`
 
-![AutoLOD_Preferences]()
+![AutoLOD_Preferences](../AutoLOD%20Preferences.PNG)
 ### Max execution time
 One of the features of AutoLOD is to keep the editor running responsively, so it’s possible to set the max execution time for coroutines that run. AutLOD will spawn LOD generators on separate threads, however, some generators may require main thread usage for accessing non thread-safe Unity data structures and classes.
 
