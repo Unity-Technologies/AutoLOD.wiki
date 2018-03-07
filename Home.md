@@ -14,6 +14,8 @@ One of the features of AutoLOD is to keep the editor running responsively, so it
 ### Default Mesh Simplifier / Batcher
 All simplifiers (IMeshSimplifier) and batchers (IBatcher) are enumerated and provided here for selection. By allowing for multiple implementations, different approaches can be compared.
 
+The default mesh simplifier is used to generate LODs on import and when explicitly called. The default batcher is used in HLOD generation when combining objects that are located within the same LODVolume.
+
 ### Maximum LOD Generated
 Controls the depth of the generated LOD chain.
 
