@@ -1,4 +1,7 @@
 # HLOD Implementation (SceneLOD)
+
+[Quick Tutorial Video](http://www.youtube.com/watch?v=EuBeZvzVwrw "SceneLOD Tutorial")
+
 SceneLOD is inspired by the work of [Erikson, C., D. Manocha, and W. Baxter](https://www.cs.unc.edu/Research/ProjectSummaries/hlods.pdf) in a [2001 I3D Paper](http://www.cs.unc.edu/~walk/hlod/paper/Erikson_HLODs_I3D01.pdf).
 Our implementation departs from the paper in the following ways:
 - HLOD generation occurs at edit time (however, the framework doesn’t preclude having run-time generation)
