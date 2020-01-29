@@ -26,7 +26,7 @@ In the case where non realtime-ready assets are brought into Unity these would n
 Controls whether automatic LOD generation will happen on import. Even if this option is disabled it is still possible to generate LOD chains individually on individual files.
 
 ### SceneLOD
-Enable Hierarchical LOD (HLOD) support for scenes, which will automatically generate and stay updated in the background.  
+Enable Hierarchical LOD (HLOD) support for scenes, which will automatically generate and stay updated in the background.
 Watch a [Quick Tutorial Video](http://www.youtube.com/watch?v=EuBeZvzVwrw "SceneLOD Tutorial") on how to use this feature.
 
 ### Show Volume Bounds (for SceneLOD)
