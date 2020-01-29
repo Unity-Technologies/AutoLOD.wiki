@@ -27,7 +27,7 @@ Controls whether automatic LOD generation will happen on import. Even if this op
 
 ### SceneLOD
 Enable Hierarchical LOD (HLOD) support for scenes, which will automatically generate and stay updated in the background.
-Watch a [Quick Tutorial Video](http://www.youtube.com/watch?v=EuBeZvzVwrw "SceneLOD Tutorial") on how to use this feature.
+Watch a [quick tutorial video](http://www.youtube.com/watch?v=EuBeZvzVwrw "SceneLOD Tutorial") on how to use this feature.
 
 ### Show Volume Bounds (for SceneLOD)
 This will display the bounds visually of the bounding volume hierarchy (currently an Octree)
